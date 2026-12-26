@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Eksport",
   "lblPnlLinkDrop": "Lepaskan untuk memaut",
   "lblPnlLinkNoCards": "Tiada kad terpaut",
-  "lblPnlLinkDropMedia": "Lepaskan untuk pautan media"
+  "lblPnlLinkDropMedia": "Lepaskan untuk pautan media",
+  "lblStgBackup": "Tetapan",
+  "msgStgBackupHint": "Menyimpan tetapan dan senarai anda dalam satu fail, untuk disimpan sebagai sandaran atau dipindahkan ke komputer lain.",
+  "btnStgBackupExport": "Eksport…",
+  "btnStgBackupImport": "Import…",
+  "ttlStgBackupAsk": "Import tetapan?",
+  "msgStgBackupAsk": "Tetapan dan senarai semasa anda akan digantikan dengan yang ada dalam fail. Salinan tetapan semasa disimpan dalam folder data apl.",
+  "btnStgBackupCancel": "Batal",
+  "btnStgBackupReplace": "Ganti",
+  "msgStgBackupImported": "Tetapan diimport.",
+  "msgStgBackupOtherApp": "Fail ini dieksport oleh apl lain.",
+  "msgStgBackupBadFile": "Fail ini bukan eksport tetapan yang boleh dibaca. Tiada apa yang diubah.",
+  "msgStgBackupFailed": "Fail tidak dapat ditulis. Tiada apa yang diubah."
 }

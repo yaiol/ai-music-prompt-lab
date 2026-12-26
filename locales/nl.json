@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Exporteren",
   "lblPnlLinkDrop": "Neerzetten om te koppelen",
   "lblPnlLinkNoCards": "Geen gekoppelde kaarten",
-  "lblPnlLinkDropMedia": "Neerzetten om media te koppelen"
+  "lblPnlLinkDropMedia": "Neerzetten om media te koppelen",
+  "lblStgBackup": "Instellingen",
+  "msgStgBackupHint": "Slaat je instellingen en lijsten op in één bestand, om te bewaren als reservekopie of om naar een andere computer te verplaatsen.",
+  "btnStgBackupExport": "Exporteren…",
+  "btnStgBackupImport": "Importeren…",
+  "ttlStgBackupAsk": "Instellingen importeren?",
+  "msgStgBackupAsk": "Je huidige instellingen en lijsten worden vervangen door die in het bestand. Een kopie van de huidige wordt bewaard in de datamap van de app.",
+  "btnStgBackupCancel": "Annuleren",
+  "btnStgBackupReplace": "Vervangen",
+  "msgStgBackupImported": "Instellingen geïmporteerd.",
+  "msgStgBackupOtherApp": "Dit bestand is geëxporteerd door een andere app.",
+  "msgStgBackupBadFile": "Dit bestand is geen leesbare instellingsexport. Er is niets gewijzigd.",
+  "msgStgBackupFailed": "Kan het bestand niet wegschrijven. Er is niets gewijzigd."
 }

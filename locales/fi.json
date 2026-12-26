@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Vie",
   "lblPnlLinkDrop": "Pudota linkittääksesi",
   "lblPnlLinkNoCards": "Ei linkitettyjä kortteja",
-  "lblPnlLinkDropMedia": "Pudota linkittääksesi median"
+  "lblPnlLinkDropMedia": "Pudota linkittääksesi median",
+  "lblStgBackup": "Asetukset",
+  "msgStgBackupHint": "Tallentaa asetukset ja luettelot yhteen tiedostoon varmuuskopioksi tai toiselle tietokoneelle siirrettäväksi.",
+  "btnStgBackupExport": "Vie…",
+  "btnStgBackupImport": "Tuo…",
+  "ttlStgBackupAsk": "Tuodaanko asetukset?",
+  "msgStgBackupAsk": "Nykyiset asetuksesi ja luettelosi korvataan tiedoston tiedoilla. Kopio nykyisistä säilytetään sovelluksen datakansiossa.",
+  "btnStgBackupCancel": "Peruuta",
+  "btnStgBackupReplace": "Korvaa",
+  "msgStgBackupImported": "Asetukset tuotu.",
+  "msgStgBackupOtherApp": "Tämän tiedoston on vienyt toinen sovellus.",
+  "msgStgBackupBadFile": "Tämä tiedosto ei ole luettavissa oleva asetusten vientitiedosto. Mitään ei muutettu.",
+  "msgStgBackupFailed": "Tiedostoon kirjoittaminen epäonnistui. Mitään ei muutettu."
 }

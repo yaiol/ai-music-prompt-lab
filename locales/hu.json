@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Exportálás",
   "lblPnlLinkDrop": "Ejtse a csatoláshoz",
   "lblPnlLinkNoCards": "Nincsenek kapcsolt kártyák",
-  "lblPnlLinkDropMedia": "Ejtse a média csatolásához"
+  "lblPnlLinkDropMedia": "Ejtse a média csatolásához",
+  "lblStgBackup": "Beállítások",
+  "msgStgBackupHint": "Egyetlen fájlba menti a beállításokat és listákat biztonsági mentésként, vagy egy másik számítógépre való átvitelhez.",
+  "btnStgBackupExport": "Exportálás…",
+  "btnStgBackupImport": "Importálás…",
+  "ttlStgBackupAsk": "Beállítások importálása?",
+  "msgStgBackupAsk": "A jelenlegi beállításait és listáit a fájlban lévők váltják fel. A jelenlegiek egy másolata az alkalmazás adatmappájában marad.",
+  "btnStgBackupCancel": "Mégse",
+  "btnStgBackupReplace": "Csere",
+  "msgStgBackupImported": "Beállítások importálva.",
+  "msgStgBackupOtherApp": "Ezt a fájlt egy másik alkalmazás exportálta.",
+  "msgStgBackupBadFile": "Ez a fájl nem egy olvasható beállítás-export. Semmi sem változott.",
+  "msgStgBackupFailed": "A fájl írása sikertelen. Semmi sem változott."
 }

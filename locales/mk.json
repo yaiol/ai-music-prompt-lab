@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Извоз",
   "lblPnlLinkDrop": "Пушти за поврзување",
   "lblPnlLinkNoCards": "Нема поврзани картички",
-  "lblPnlLinkDropMedia": "Пушти за поврзување медиа"
+  "lblPnlLinkDropMedia": "Пушти за поврзување медиа",
+  "lblStgBackup": "Поставки",
+  "msgStgBackupHint": "Ги зачувува вашите поставки и листи во една датотека, за да ја чувате како резервна копија или да ја префрлите на друг компјутер.",
+  "btnStgBackupExport": "Исклучи…",
+  "btnStgBackupImport": "Внеси…",
+  "ttlStgBackupAsk": "Да се увозат поставките?",
+  "msgStgBackupAsk": "Вашите тековни поставки и листи ќе бидат заменети со оние во датотеката. Копија од тековните се чува во папка со податоци на апликацијата.",
+  "btnStgBackupCancel": "Откажи",
+  "btnStgBackupReplace": "Замени",
+  "msgStgBackupImported": "Поставките се увезени.",
+  "msgStgBackupOtherApp": "Оваа datoteka e exportirana od druga aplikacija.",
+  "msgStgBackupBadFile": "Оваа датотека не е читлив извоз на поставки. Ништо не е сменето.",
+  "msgStgBackupFailed": "Датотеката не може да се запише. Ништо не е сменето."
 }

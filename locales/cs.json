@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Exportovat",
   "lblPnlLinkDrop": "Přetáhněte pro propojení",
   "lblPnlLinkNoCards": "Žádné propojené karty",
-  "lblPnlLinkDropMedia": "Přetáhněte pro propojení média"
+  "lblPnlLinkDropMedia": "Přetáhněte pro propojení média",
+  "lblStgBackup": "Nastavení",
+  "msgStgBackupHint": "Uloží vaše nastavení a seznamy do jednoho souboru pro použití jako záloha nebo přenos do jiného počítače.",
+  "btnStgBackupExport": "Exportovat…",
+  "btnStgBackupImport": "Importovat…",
+  "ttlStgBackupAsk": "Importovat nastavení?",
+  "msgStgBackupAsk": "Vaše aktuální nastavení a seznamy budou nahrazeny těmi v souboru. Kopie aktuálních je uložena ve složce dat aplikace.",
+  "btnStgBackupCancel": "Zrušit",
+  "btnStgBackupReplace": "Nahradit",
+  "msgStgBackupImported": "Nastavení bylo importováno.",
+  "msgStgBackupOtherApp": "Tento soubor byl exportován jinou aplikací.",
+  "msgStgBackupBadFile": "Tento soubor není čitelným exportem nastavení. Nic nebylo změněno.",
+  "msgStgBackupFailed": "Soubor se nepodařilo zapsat. Nic nebylo změněno."
 }

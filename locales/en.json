@@ -421,5 +421,17 @@
   "tipHdrExportProj": "Export",
   "lblPnlLinkDrop": "Drop to link",
   "lblPnlLinkNoCards": "No linked cards",
-  "lblPnlLinkDropMedia": "Drop to link media"
+  "lblPnlLinkDropMedia": "Drop to link media",
+  "lblStgBackup": "Settings",
+  "msgStgBackupHint": "Saves your settings and lists in one file, to keep as a backup or to move to another computer.",
+  "btnStgBackupExport": "Export…",
+  "btnStgBackupImport": "Import…",
+  "ttlStgBackupAsk": "Import settings?",
+  "msgStgBackupAsk": "Your current settings and lists are replaced by the ones in the file. A copy of the current ones is kept in the app's data folder.",
+  "btnStgBackupCancel": "Cancel",
+  "btnStgBackupReplace": "Replace",
+  "msgStgBackupImported": "Settings imported.",
+  "msgStgBackupOtherApp": "This file was exported by another app.",
+  "msgStgBackupBadFile": "This file is not a settings export that can be read. Nothing was changed.",
+  "msgStgBackupFailed": "The file could not be written. Nothing was changed."
 }

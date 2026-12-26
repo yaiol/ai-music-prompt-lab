@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Ekspor",
   "lblPnlLinkDrop": "Jatuhkan untuk menautkan",
   "lblPnlLinkNoCards": "Tidak ada kartu tertaut",
-  "lblPnlLinkDropMedia": "Jatuhkan untuk menautkan media"
+  "lblPnlLinkDropMedia": "Jatuhkan untuk menautkan media",
+  "lblStgBackup": "Pengaturan",
+  "msgStgBackupHint": "Menyimpan pengaturan dan daftar Anda dalam satu file, untuk disimpan sebagai cadangan atau dipindah ke komputer lain.",
+  "btnStgBackupExport": "Ekspor…",
+  "btnStgBackupImport": "Impor…",
+  "ttlStgBackupAsk": "Impor pengaturan?",
+  "msgStgBackupAsk": "Pengaturan dan daftar Anda saat ini akan digantikan oleh yang ada di file. Salinan pengaturan saat ini disimpan di folder data aplikasi.",
+  "btnStgBackupCancel": "Batal",
+  "btnStgBackupReplace": "Ganti",
+  "msgStgBackupImported": "Pengaturan berhasil diimpor.",
+  "msgStgBackupOtherApp": "Berkas ini diekspor oleh aplikasi lain.",
+  "msgStgBackupBadFile": "Berkas ini bukan ekspor pengaturan yang dapat dibaca. Tidak ada yang diubah.",
+  "msgStgBackupFailed": "Berkas tidak dapat ditulis. Tidak ada yang diubah."
 }

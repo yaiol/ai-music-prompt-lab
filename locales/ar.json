@@ -417,5 +417,17 @@
   "tipHdrExportProj": "تصدير",
   "lblPnlLinkDrop": "أفلت للربط",
   "lblPnlLinkNoCards": "لا توجد بطاقات مرتبطة",
-  "lblPnlLinkDropMedia": "أفلت لربط الوسائط"
+  "lblPnlLinkDropMedia": "أفلت لربط الوسائط",
+  "lblStgBackup": "الإعدادات",
+  "msgStgBackupHint": "يحفظ إعداداتك وقوائمك في ملف واحد للاحتفاظ به كنسخة احتياطية أو للانتقال إلى جهاز آخر.",
+  "btnStgBackupExport": "تصدير…",
+  "btnStgBackupImport": "استيراد…",
+  "ttlStgBackupAsk": "استيراد الإعدادات؟",
+  "msgStgBackupAsk": "سيتم استبدال إعداداتك وقوائمك الحالية بالملف الموجود. تم الاحتفاظ بننسخة من الإعدادات الحالية في مجلد بيانات التطبيق.",
+  "btnStgBackupCancel": "إلغاء",
+  "btnStgBackupReplace": "استبدال",
+  "msgStgBackupImported": "تم استيراد الإعدادات.",
+  "msgStgBackupOtherApp": "تم تصدير هذا الملف بواسطة تطبيق آخر.",
+  "msgStgBackupBadFile": "هذا الملف ليس تصديراً للإعدادات يمكن قراءته. لم يتم تغيير شيء.",
+  "msgStgBackupFailed": "تعذر كتابة الملف. لم يتم تغيير شيء."
 }

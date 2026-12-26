@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Eksportuoti",
   "lblPnlLinkDrop": "Numeskite susiejimui",
   "lblPnlLinkNoCards": "Nėra susietų kortelių",
-  "lblPnlLinkDropMedia": "Numeskite, kad susietumėte mediją"
+  "lblPnlLinkDropMedia": "Numeskite, kad susietumėte mediją",
+  "lblStgBackup": "Nustatymai",
+  "msgStgBackupHint": "Išsaugo jūsų nustatymus ir sąrašus viename faile, kad galėtumėte turėti atsarginę kopiją arba perkelti į kitą kompiuterį.",
+  "btnStgBackupExport": "Eksportuoti…",
+  "btnStgBackupImport": "Importuoti…",
+  "ttlStgBackupAsk": "Importuoti nustatymus?",
+  "msgStgBackupAsk": "Dabartiniai jūsų nustatymai ir sąrašai bus pakeisti esančiais faile. Dabartinių kopija saugoma programėlės duomenų aplanke.",
+  "btnStgBackupCancel": "Atšaukti",
+  "btnStgBackupReplace": "Pakeisti",
+  "msgStgBackupImported": "Nustatymai importuoti.",
+  "msgStgBackupOtherApp": "Šį failą eksportavo kita programa.",
+  "msgStgBackupBadFile": "Šis failas nėra skaitomas nustatymų eksportas. Niekas nebuvo pakeista.",
+  "msgStgBackupFailed": "Nepavyko įrašyti failo. Niekas nebuvo pakeista."
 }

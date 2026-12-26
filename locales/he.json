@@ -417,5 +417,17 @@
   "tipHdrExportProj": "ייצוא",
   "lblPnlLinkDrop": "שחרר לקישור",
   "lblPnlLinkNoCards": "אין כרטיסים מקושרים",
-  "lblPnlLinkDropMedia": "שחרר לקישור מדיה"
+  "lblPnlLinkDropMedia": "שחרר לקישור מדיה",
+  "lblStgBackup": "הגדרות",
+  "msgStgBackupHint": "שומר את ההגדרות והרשימות שלך בקובץ אחד, לשמירה כגיבוי או להעברה למחשב אחר.",
+  "btnStgBackupExport": "ייצוא…",
+  "btnStgBackupImport": "ייבוא…",
+  "ttlStgBackupAsk": "ייבוא הגדרות?",
+  "msgStgBackupAsk": "ההגדרות והרשימות הנוכחיות שלך יוחלפו באלו שקובץ. עותק של הנוכחיים נשמר בתיקיית הנתונים של האפליקציה.",
+  "btnStgBackupCancel": "ביטול",
+  "btnStgBackupReplace": "החلاف",
+  "msgStgBackupImported": "ההגדרות יובא.",
+  "msgStgBackupOtherApp": "קובץ זה יוצא על ידי יישום אחר.",
+  "msgStgBackupBadFile": "קובץ זה אינו ייצוא הגדרות שניתן לקרוא. דבר לא שונה.",
+  "msgStgBackupFailed": "לא ניתן לכתוב את הקובץ. דבר לא שונה."
 }

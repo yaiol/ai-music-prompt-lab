@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Exportieren",
   "lblPnlLinkDrop": "Zum Verknüpfen ablegen",
   "lblPnlLinkNoCards": "Keine verknüpften Karten",
-  "lblPnlLinkDropMedia": "Zum Verknüpfen ablegen"
+  "lblPnlLinkDropMedia": "Zum Verknüpfen ablegen",
+  "lblStgBackup": "Einstellungen",
+  "msgStgBackupHint": "Speichert Ihre Einstellungen und Listen in einer Datei, um sie als Backup zu behalten oder auf einen anderen Computer zu übertragen.",
+  "btnStgBackupExport": "Exportieren…",
+  "btnStgBackupImport": "Importieren…",
+  "ttlStgBackupAsk": "Einstellungen importieren?",
+  "msgStgBackupAsk": "Deine aktuellen Einstellungen und Listen werden durch die aus der Datei ersetzt. Eine Kopie der aktuellen wird im Datenordner der App gespeichert.",
+  "btnStgBackupCancel": "Abbrechen",
+  "btnStgBackupReplace": "Ersetzen",
+  "msgStgBackupImported": "Einstellungen importiert.",
+  "msgStgBackupOtherApp": "Diese Datei wurde von einer anderen App exportiert.",
+  "msgStgBackupBadFile": "Diese Datei ist kein lesbarer Einstellungsexport. Es wurde nichts geändert.",
+  "msgStgBackupFailed": "Die Datei konnte nicht geschrieben werden. Es wurde nichts geändert."
 }

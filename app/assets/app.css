@@ -75,7 +75,7 @@ button.ap-ok { color: var(--uis-ok); border-color: var(--uis-ok); }
 .ap-nested { z-index: 60; }
 
 /* ── Settings pages ── */
-.ap-stg { display: flex; flex-direction: column; gap: 14px; max-width: 640px; }
+.ap-stg { display: flex; flex-direction: column; gap: 14px; }
 
 /* ── Player and status line ── */
 .ap-player-title { font-size: 12px; font-weight: 600; max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex-shrink: 0; }
@@ -93,7 +93,6 @@ button.ap-ok { color: var(--uis-ok); border-color: var(--uis-ok); }
 .ap-colour-row { display: flex; align-items: center; gap: 10px; padding: 4px 0; }
 .ap-colour-name { display: flex; align-items: center; gap: 7px; width: 150px; flex-shrink: 0; font-size: 13px; font-weight: 600; }
 .ap-limit { display: flex; flex-direction: column; gap: 6px; flex-shrink: 0; }
-.ap-divider { border-top: 1px solid var(--uis-border); padding-top: 16px; }
 .ap-mono { flex: 1; font-family: monospace; }
 .ap-tag-list { display: flex; flex-direction: column; gap: 6px; max-height: 260px; overflow-y: auto; margin-top: 12px; }
 .ap-tag-row { display: flex; align-items: center; gap: 8px; padding: 5px 10px; border-radius: 7px; border: 1px solid var(--uis-border-strong); background: var(--uis-bg-input); }

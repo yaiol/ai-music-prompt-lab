@@ -417,5 +417,17 @@
   "tipHdrExportProj": "निर्यात करा",
   "lblPnlLinkDrop": "लिंक करण्यासाठी सोडा",
   "lblPnlLinkNoCards": "कोणतेही लिंक केलेले कार्ड नाहीत",
-  "lblPnlLinkDropMedia": "मीडिया लिंक करण्यासाठी सोडा"
+  "lblPnlLinkDropMedia": "मीडिया लिंक करण्यासाठी सोडा",
+  "lblStgBackup": "सेटिंग्ज",
+  "msgStgBackupHint": "बॅकअप म्हणून ठेवण्यासाठी किंवा इतर संगणकावर हलवण्यासाठी तुमची सेटिंग्ज आणि याद्या एकाच फाईलमध्ये सेव्ह करते.",
+  "btnStgBackupExport": "एक्सपोर्ट…",
+  "btnStgBackupImport": "इमपोर्ट…",
+  "ttlStgBackupAsk": "सेटिंग्ज इमपोर्ट करायच्या का?",
+  "msgStgBackupAsk": "तुमची सध्याची सेटिंग्ज आणि याद्या फाईलमधील सेटिंग्जने बदलल्या जातील. सध्याच्या सेटिंग्जची प्रत ॲपच्या डेटा फोल्डरमध्ये ठेवली आहे.",
+  "btnStgBackupCancel": "रद्द करा",
+  "btnStgBackupReplace": "बदला",
+  "msgStgBackupImported": "सेटिंग्ज इम्पोर्ट केल्या.",
+  "msgStgBackupOtherApp": "ही फाइल अन्य App द्वारे निर्यात केली गेली आहे.",
+  "msgStgBackupBadFile": "ही फाइल वाचण्यायोग्य सेटिंग्ज निर्यात नाही. काहीही बदलले नाही.",
+  "msgStgBackupFailed": "फाइल लिहू शकली नाही. काहीही बदलले नाही."
 }

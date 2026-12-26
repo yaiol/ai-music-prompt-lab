@@ -417,5 +417,17 @@
   "tipHdrExportProj": "صادر کردن",
   "lblPnlLinkDrop": "برای پیوند دادن رها کنید",
   "lblPnlLinkNoCards": "هیچ کارت پیوند شده‌ای وجود ندارد",
-  "lblPnlLinkDropMedia": "برای پیوند دادن رسانه رها کنید"
+  "lblPnlLinkDropMedia": "برای پیوند دادن رسانه رها کنید",
+  "lblStgBackup": "تنظیمات",
+  "msgStgBackupHint": "تنظیمات و فهرست‌های شما را در یک فایل ذخیره می‌کند تا به‌عنوان نسخه پشتیبان نگه دارید یا به رایانه دیگری منتقل کنید.",
+  "btnStgBackupExport": "صصدور…",
+  "btnStgBackupImport": "وارد کردن…",
+  "ttlStgBackupAsk": "تنظیمات وارد شوند؟",
+  "msgStgBackupAsk": "تنظیمات و فهرست‌های فعلی شما با موارد موجود در فایل جایگزین می‌شوند. یک نسخه از تنظیمات فعلی در پوشه داده‌های برنامه ذخیره می‌شود.",
+  "btnStgBackupCancel": "لغو",
+  "btnStgBackupReplace": "جایگزین کردن",
+  "msgStgBackupImported": "تنظیمات وارد شد.",
+  "msgStgBackupOtherApp": "این فایل توسط برنامه دیگری صادر شده است.",
+  "msgStgBackupBadFile": "این فایل خروجی تنظیمات قابل خواندنی نیست. چیزی تغییر نکرد.",
+  "msgStgBackupFailed": "نوشتن فایل امکان‌پذیر نبود. چیزی تغییر نکرد."
 }

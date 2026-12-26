@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Izvozi",
   "lblPnlLinkDrop": "Spustite za povezavo",
   "lblPnlLinkNoCards": "Ni povezanih kartic",
-  "lblPnlLinkDropMedia": "Spustite za povezavo z medijem"
+  "lblPnlLinkDropMedia": "Spustite za povezavo z medijem",
+  "lblStgBackup": "Nastavitve",
+  "msgStgBackupHint": "Shrani vaše nastavitve in sezname v eno datoteko za uporabo kot varnostno kopijo ali prenos na drug računalnik.",
+  "btnStgBackupExport": "Izvozi…",
+  "btnStgBackupImport": "Uvozi…",
+  "ttlStgBackupAsk": "Uvozi nastavitve?",
+  "msgStgBackupAsk": "Vaše trenutne nastavitve in seznami bodo nadomeščeni s tistimi v datoteki. Kopija trenutnih je shranjena v mapi s podatki aplikacije.",
+  "btnStgBackupCancel": "Prekliči",
+  "btnStgBackupReplace": "Zamenjaj",
+  "msgStgBackupImported": "Nastavitve uvožene.",
+  "msgStgBackupOtherApp": "To datoteko je izvozila druga aplikacija.",
+  "msgStgBackupBadFile": "Ta datoteka ni berljiv izvoz nastavitev. Nič ni bilo spremenjeno.",
+  "msgStgBackupFailed": "Datoteke ni mogoče zapisati. Nič ni bilo spremenjeno."
 }

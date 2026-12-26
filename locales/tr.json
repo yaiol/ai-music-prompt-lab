@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Dışa aktar",
   "lblPnlLinkDrop": "Bağlamak için bırak",
   "lblPnlLinkNoCards": "Bağlı kart yok",
-  "lblPnlLinkDropMedia": "Medyayı bağlamak için bırak"
+  "lblPnlLinkDropMedia": "Medyayı bağlamak için bırak",
+  "lblStgBackup": "Ayarlar",
+  "msgStgBackupHint": "Ayarlarınızı ve listelerinizi yedek olarak saklamak veya başka bir bilgisayara taşımak için tek bir dosyada kaydeder.",
+  "btnStgBackupExport": "Dışa aktar…",
+  "btnStgBackupImport": "İçe aktar…",
+  "ttlStgBackupAsk": "Ayarlar içe aktarılsın mı?",
+  "msgStgBackupAsk": "Mevcut ayarlarınız ve listeleriniz dosyadakilerle değiştirilecektir. Mevcut olanların bir kopyası uygulamanın veri klasöründe saklanır.",
+  "btnStgBackupCancel": "İptal",
+  "btnStgBackupReplace": "Değiştir",
+  "msgStgBackupImported": "Ayarlar içeri aktarıldı.",
+  "msgStgBackupOtherApp": "Bu dosya başka bir uygulama tarafından dışa aktarıldı.",
+  "msgStgBackupBadFile": "Bu dosya okunabilir bir ayar dışa aktarımı değil. Hiçbir şey değiştirilmedi.",
+  "msgStgBackupFailed": "Dosya yazılamadı. Hiçbir şey değiştirilmedi."
 }

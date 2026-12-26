@@ -418,5 +418,17 @@
   "tipHdrExportProj": "Exporter",
   "lblPnlLinkDrop": "Déposer pour lier",
   "lblPnlLinkNoCards": "Aucune carte liée",
-  "lblPnlLinkDropMedia": "Déposer pour lier le média"
+  "lblPnlLinkDropMedia": "Déposer pour lier le média",
+  "lblStgBackup": "Paramètres",
+  "msgStgBackupHint": "Enregistre vos paramètres et listes dans un seul fichier, à conserver en sauvegarde ou à transférer sur un autre ordinateur.",
+  "btnStgBackupExport": "Exporter…",
+  "btnStgBackupImport": "Importer…",
+  "ttlStgBackupAsk": "Importer les paramètres ?",
+  "msgStgBackupAsk": "Vos paramètres et listes actuels seront remplacés par ceux du fichier. Une copie des paramètres actuels est conservée dans le dossier de données de l'application.",
+  "btnStgBackupCancel": "Annuler",
+  "btnStgBackupReplace": "Remplacer",
+  "msgStgBackupImported": "Paramètres importés.",
+  "msgStgBackupOtherApp": "Ce fichier a été exporté par une autre application.",
+  "msgStgBackupBadFile": "Ce fichier n'est pas un export de paramètres lisible. Rien n'a été modifié.",
+  "msgStgBackupFailed": "Impossible d'écrire le fichier. Rien n'a été modifié."
 }

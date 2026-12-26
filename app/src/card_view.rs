@@ -1,13 +1,14 @@
 //! The cards of the main view, in the two layouts of the Electron app: the grid tile and the one-line list row. Both are built from
 //! the same facts (`Facts`) and the same buttons, so what a card offers cannot differ between the layouts.
 
+use crate::icons::{self, FileIcon};
 use crate::{
     dnd::{self, Dragged, DropAt},
     ui::{title_of, Act, Dialog, Nav, Ui},
 };
 use dioxus::prelude::*;
 use dioxus_free_icons::{
-    icons::ld_icons::{LdCheck, LdChevronDown, LdChevronRight, LdCopy, LdFile, LdFileMusic, LdFolderOpen, LdGlobe, LdLink2, LdMicVocal, LdMusic, LdMusic2, LdPause, LdPencil, LdPlay, LdSquare, LdSquareCheck, LdStar, LdTag, LdTrash2, LdTriangleAlert, LdX},
+    icons::ld_icons::{LdCheck, LdChevronDown, LdChevronRight, LdFile, LdFileMusic, LdFolderOpen, LdGlobe, LdLink2, LdMicVocal, LdMusic, LdMusic2, LdPause, LdPencil, LdPlay, LdSquare, LdSquareCheck, LdStar, LdTag, LdTrash2, LdTriangleAlert, LdX},
     Icon,
 };
 use engine::store::{Card, Url};
@@ -192,11 +193,11 @@ enum Copy {
 #[component]
 fn CopyBtn(card: Card, what: Copy, shown: bool, linked_style: bool) -> Element {
     let ui = use_context::<Ui>();
-    let (mode, key, tip) = match what {
-        Copy::Title => ("title", format!("{}_title", card.id), ui.t("tipCardCopyTitle")),
-        Copy::Style if linked_style => ("linked", format!("{}_linked", card.id), ui.t("tipCardCopyStyle")),
-        Copy::Style => ("", card.id.clone(), ui.t("tipCardCopyStyle")),
-        Copy::Lyrics => ("lyrics", format!("{}_lyrics", card.id), ui.t("tipCardCopyLyrics")),
+    let (mode, key, tip, glyph) = match what {
+        Copy::Title => ("title", format!("{}_title", card.id), ui.t("tipCardCopyTitle"), icons::COPY_TITLE),
+        Copy::Style if linked_style => ("linked", format!("{}_linked", card.id), ui.t("tipCardCopyStyle"), icons::COPY_STYLE),
+        Copy::Style => ("", card.id.clone(), ui.t("tipCardCopyStyle"), icons::COPY_STYLE),
+        Copy::Lyrics => ("lyrics", format!("{}_lyrics", card.id), ui.t("tipCardCopyLyrics"), icons::COPY_LYRICS),
     };
     let done = (ui.copied)() == key;
     rsx! {
@@ -208,7 +209,7 @@ fn CopyBtn(card: Card, what: Copy, shown: bool, linked_style: bool) -> Element {
             if done {
                 Icon { width: 14, height: 14, icon: LdCheck }
             } else {
-                Icon { width: 14, height: 14, icon: LdCopy }
+                FileIcon { svg: glyph }
             }
         }
     }

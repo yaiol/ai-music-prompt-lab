@@ -12,6 +12,7 @@ pub mod news;
 mod dlg_news;
 mod news_loader;
 mod markdown_renderer;
+mod stg_backup;
 mod stg_view;
 
 pub use bar_window::UisBarWindow;
@@ -19,6 +20,7 @@ pub use header::UisAppHeader;
 pub use icons::UisIcoGithub;
 pub use news_loader::{UisBtnNews, UisBtnUpdate, UisNewsLoader};
 pub use stg_view::UisStgView;
+pub use stg_backup::{UisBackupError, UisStgBackup, file_name, pack, unpack};
 mod btn_copy;
 mod fld_value;
 mod menu;

@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Експортувати",
   "lblPnlLinkDrop": "Відпустіть для прив'язки",
   "lblPnlLinkNoCards": "Немає пов'язаних карток",
-  "lblPnlLinkDropMedia": "Відпустіть для прив'язки медіа"
+  "lblPnlLinkDropMedia": "Відпустіть для прив'язки медіа",
+  "lblStgBackup": "Налаштування",
+  "msgStgBackupHint": "Зберігає ваші налаштування та списки в один файл для збереження як резервної копії або перенесення на інший комп'ютер.",
+  "btnStgBackupExport": "Експортувати…",
+  "btnStgBackupImport": "Імпортувати…",
+  "ttlStgBackupAsk": "Імпортувати налаштування?",
+  "msgStgBackupAsk": "Ваші поточні налаштування та списки будуть замінені на ті, що у файлі. Копія поточних зберігається в папці даних програми.",
+  "btnStgBackupCancel": "Скасувати",
+  "btnStgBackupReplace": "Замінити",
+  "msgStgBackupImported": "Налаштування імпортовано.",
+  "msgStgBackupOtherApp": "Цей файл було експортовано іншою програмою.",
+  "msgStgBackupBadFile": "Цей файл не є читабельним експортом налаштувань. Нічого не змінено.",
+  "msgStgBackupFailed": "Не вдалося записати файл. Нічого не змінено."
 }

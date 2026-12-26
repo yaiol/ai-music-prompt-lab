@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Hamisha",
   "lblPnlLinkDrop": "Dondosha ili kuunganisha",
   "lblPnlLinkNoCards": "Hakuna kadi zilizounganishwa",
-  "lblPnlLinkDropMedia": "Dondosha ili kuunganisha media"
+  "lblPnlLinkDropMedia": "Dondosha ili kuunganisha media",
+  "lblStgBackup": "Mipangilio",
+  "msgStgBackupHint": "Huhifadhi mipangilio na orodha zako katika faili moja, ili kuweka kama nakala rudufu au kuhamisha kwenye kompyuta nyingine.",
+  "btnStgBackupExport": "Hamisha nje…",
+  "btnStgBackupImport": "Leta ndani…",
+  "ttlStgBackupAsk": "Leta mipangilio?",
+  "msgStgBackupAsk": "Mipangilio na orodha zako za sasa zitabadilishwa na zile zilizomo kwenye faili. Nakala ya za sasa imehifadhiwa kwenye folda ya data ya programu.",
+  "btnStgBackupCancel": "Ghairi",
+  "btnStgBackupReplace": "Badilisha",
+  "msgStgBackupImported": "Mipangilio imeletwa ndani.",
+  "msgStgBackupOtherApp": "Faili hii imesafirishwa nje na programu nyingine.",
+  "msgStgBackupBadFile": "Faili hii sio usafirishaji wa mipangilio inayoweza kusomwa. Hakuna kilichobadilishwa.",
+  "msgStgBackupFailed": "Imeshindwa kuandika faili. Hakuna kilichobadilishwa."
 }

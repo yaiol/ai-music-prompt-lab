@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Esporta",
   "lblPnlLinkDrop": "Rilascia per collegare",
   "lblPnlLinkNoCards": "Nessuna scheda collegata",
-  "lblPnlLinkDropMedia": "Rilascia per collegare media"
+  "lblPnlLinkDropMedia": "Rilascia per collegare media",
+  "lblStgBackup": "Impostazioni",
+  "msgStgBackupHint": "Salva le tue impostazioni e liste in un unico file, da conservare come backup o da spostare su un altro computer.",
+  "btnStgBackupExport": "Esporta…",
+  "btnStgBackupImport": "Importa…",
+  "ttlStgBackupAsk": "Vuoi importare le impostazioni?",
+  "msgStgBackupAsk": "Le impostazioni e gli elenchi attuali verranno sostituiti da quelli presenti nel file. Una copia di quelli attuali viene conservata nella cartella dati dell'applicazione.",
+  "btnStgBackupCancel": "Annulla",
+  "btnStgBackupReplace": "Sostituisci",
+  "msgStgBackupImported": "Impostazioni importate.",
+  "msgStgBackupOtherApp": "Questo file è stato esportato da un'altra applicazione.",
+  "msgStgBackupBadFile": "Questo file non è un'esportazione di impostazioni leggibile. Non è stato modificato nulla.",
+  "msgStgBackupFailed": "Impossibile scrivere il file. Non è stato modificato nulla."
 }

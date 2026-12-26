@@ -417,5 +417,17 @@
   "tipHdrExportProj": "Извоз",
   "lblPnlLinkDrop": "Пусти за повезивање",
   "lblPnlLinkNoCards": "Нема повезаних картица",
-  "lblPnlLinkDropMedia": "Пусти за повезивање медија"
+  "lblPnlLinkDropMedia": "Пусти за повезивање медија",
+  "lblStgBackup": "Подешавања",
+  "msgStgBackupHint": "Чува ваша подешавања и листе у једној датотеци, ради чувања као резервне копије или преноса на други рачунар.",
+  "btnStgBackupExport": "Извези…",
+  "btnStgBackupImport": "Увези…",
+  "ttlStgBackupAsk": "Увести подешавања?",
+  "msgStgBackupAsk": "Vaša trenutna podešavanja i liste biće zamenjeni onima u datoteci. Kopija trenutnih je sačuvana u fascikli sa podacima aplikacije.",
+  "btnStgBackupCancel": "Otkaži",
+  "btnStgBackupReplace": "Zameni",
+  "msgStgBackupImported": "Podešavanja uvezena.",
+  "msgStgBackupOtherApp": "Ову датотеку је извезла друга апликација.",
+  "msgStgBackupBadFile": "Ова датотека није читљив извоз подешавања. Ништа није промењено.",
+  "msgStgBackupFailed": "Није могуће уписати датотеку. Ништа није промењено."
 }

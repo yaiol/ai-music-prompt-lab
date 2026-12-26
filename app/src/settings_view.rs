@@ -373,7 +373,7 @@ pub fn SettingsAi() -> Element {
                     p { class: "uis-hnt", style: "color:var(--uis-ok)", "{key_on}" }
                 }
             }
-            div { class: "uis-fld-labelled ap-divider",
+            div { class: "uis-fld-labelled spaced",
                 label { class: "uis-fld-labelled-label", "{lbl_templates}" }
                 div { class: "ap-row",
                     span { class: "uis-hnt ap-grow", "{lbl_mode} - {btn_simple} / {btn_expert}" }
@@ -397,7 +397,7 @@ pub fn SettingsAi() -> Element {
                     }
                 }
             }
-            div { class: "uis-fld-labelled ap-divider",
+            div { class: "uis-fld-labelled spaced",
                 label { class: "uis-fld-labelled-label", "{lbl_limits}" }
                 div { class: "ap-row",
                     LimitField { name: "ai-limit-music", label: ui.t("lblStgAiLimitsMusic"), default: 700, min: 100.0, max: 3000.0, step: 50.0 }

@@ -417,5 +417,17 @@
   "tipHdrExportProj": "ส่งออก",
   "lblPnlLinkDrop": "วางเพื่อเชื่อมโยง",
   "lblPnlLinkNoCards": "ไม่มีการ์ดที่เชื่อมโยง",
-  "lblPnlLinkDropMedia": "วางเพื่อเชื่อมโยงสื่อ"
+  "lblPnlLinkDropMedia": "วางเพื่อเชื่อมโยงสื่อ",
+  "lblStgBackup": "การตั้งค่า",
+  "msgStgBackupHint": "บันทึกการตั้งค่าและรายการของคุณไว้ในไฟล์เดียวเพื่อเก็บไว้เป็นข้อมูลสำรองหรือย้ายไปยังคอมพิวเตอร์เครื่องอื่น",
+  "btnStgBackupExport": "ส่งออก…",
+  "btnStgBackupImport": "นำเข้า…",
+  "ttlStgBackupAsk": "นำเข้าการตั้งค่าหรือไม่",
+  "msgStgBackupAsk": "การตั้งค่าและรายการปัจจุบันของคุณจะถูกแทนที่ด้วยข้อมูลในไฟล์ สำเนาของข้อมูลปัจจุบันจะถูกเก็บไว้ในโฟลเดอร์ข้อมูลของแอป",
+  "btnStgBackupCancel": "ยกเลิก",
+  "btnStgBackupReplace": "แทนที่",
+  "msgStgBackupImported": "นำเข้าการตั้งค่าแล้ว",
+  "msgStgBackupOtherApp": "ไฟล์นี้ถูกส่งออกโดยแอปอื่น",
+  "msgStgBackupBadFile": "ไฟล์นี้ไม่ใช่การส่งออกการตั้งค่าที่อ่านได้ ไม่มีอะไรเปลี่ยนแปลง",
+  "msgStgBackupFailed": "ไม่สามารถเขียนไฟล์ได้ ไม่มีอะไรเปลี่ยนแปลง"
 }
